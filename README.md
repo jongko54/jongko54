@@ -9,7 +9,7 @@
 ### 🙋 About me
 - 🎓 인공지능공학 석사 재학 중
 - 💻 Fullstack · AI · k8s, Docker, ML/DL, GitOps
-- 🏆 Bloom x Anthropic x 서울시 해커톤
+- 🙌 Bloom x Anthropic x 서울시 해커톤 참여
 - 🏆 부산광역시 AI 경진대회 창조경제혁신센터장상
 - 🏆 AX인재전쟁 온라인 1회차 삼일PwC 상위 1% 본선 진출
 
@@ -23,11 +23,5 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=jongko54&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jongko54&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
-### 🐍 Contributions
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jongko54/jongko54/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/jongko54/jongko54/output/github-contribution-grid-snake.svg" />
-</picture>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7928ca,100:ff2e7e&height=100&section=footer" />
