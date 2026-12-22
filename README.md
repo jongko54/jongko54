@@ -11,7 +11,7 @@
 - 💻 Fullstack · AI · k8s, Docker, ML/DL, GitOps
 - 🙌 Bloom x Anthropic x 서울시 해커톤 참여
 - 🏆 부산광역시 AI 경진대회 창조경제혁신센터장상
-- 🏆 AX인재전쟁 온라인 1회차 삼일PwC 상위 1% 본선 진출
+- 🏆 AX인재전쟁 온라인 1회차 삼일PwC 2916명 중 상위 1% 본선 진출
 
 ### 🛠 Tech Stack
 
